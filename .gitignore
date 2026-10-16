@@ -13,8 +13,6 @@
 migrate_working_dir/
 
 # Environment files & Secrets
-.env
-.env.*
 *.env
 *.keystore
 *.jks
@@ -41,7 +39,6 @@ GoogleService-Info.plist
 *.ipr
 *.iws
 .idea/
-.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -65,3 +62,7 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 
+# Security cleanup utility
+clean-branch.*
+config.bat
+node_modules
