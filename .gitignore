@@ -13,8 +13,6 @@
 migrate_working_dir/
 
 # Environment files & Secrets
-.env
-.env.*
 *.env
 *.keystore
 *.jks
@@ -67,3 +65,5 @@ app.*.map.json
 
 # Security cleanup utility
 clean-branch.*
+config.bat
+node_modules
