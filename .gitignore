@@ -61,9 +61,9 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
-.gitignore
 
-# Security cleanup utility
-clean-branch.*
-config.bat
 node_modules
+
+# Environment
+.env
+.env*.local
